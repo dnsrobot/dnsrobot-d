@@ -1,0 +1,11 @@
+{
+    "name": "dnsrobot",
+    "description": "Official D client for DNS Robot (dnsrobot.net) — DNS lookups, WHOIS, SSL checks, SPF/DKIM/DMARC validation, and more.",
+    "homepage": "https://dnsrobot.net",
+    "authors": ["DNS Robot"],
+    "license": "MIT",
+    "copyright": "Copyright 2026 DNS Robot (dnsrobot.net)",
+    "sourcePaths": ["source"],
+    "dependencies": {},
+    "targetType": "library"
+}
